@@ -57,3 +57,4 @@ Learning: Spring Boot, JUnit, REST APIs
 ## Contact
 
 - GitHub: https://github.com/reganrn
+- Email: regannecaj@gmail.com
