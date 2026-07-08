@@ -12,6 +12,20 @@ My strongest current skills are Java, Oracle SQL, PL/SQL, JDBC, and database-bac
 - REST API development with Spring Boot
 - Computer engineering fundamentals in C
 
+## Skills Snapshot
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,c,maven,git,github,vscode&theme=light" alt="Java, C, Maven, Git, GitHub, and VS Code" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Oracle%20SQL-C74634?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL" />
+  <img src="https://img.shields.io/badge/JDBC-2F4F6F?style=for-the-badge" alt="JDBC" />
+</p>
+
 ## Featured Projects
 
 ### Library Management System
@@ -47,10 +61,10 @@ Repository: https://github.com/reganrn/monochrome-bot
 ## Tech Stack
 
 ```text
-Languages: Java, SQL, PL/SQL, JavaScript, basic C
+Languages: Java, SQL, PL/SQL, basic C
 Databases: Oracle Database
-Backend: JDBC, Maven, Node.js
-Tools: Git, GitHub, Docker, VS Code
+Backend: JDBC, Maven, layered Java applications
+Tools: Git, GitHub, VS Code
 Learning: Spring Boot, JUnit, REST APIs
 ```
 
